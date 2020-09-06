@@ -7,6 +7,7 @@ Encountering and resolving errors is a large part of programming. We can reduce 
 ...more...
 
 
+### "variable term used where not expected.":
 ### "unexpected instruction" when instruction is defined:
 
 Often encountered when the order of operations doesn't create the instruction until after it's needed. In a complex hierarchy, this can happen easily when reorganizing code.
@@ -14,3 +15,4 @@ Often encountered when the order of operations doesn't create the instruction un
 ### "values not comparable":
 
 Symbolic values can have several layers of metadata composed of multiple elements. Wrapping a _relativeto_ condition around a comparison can filter out values that are not compatible. For example, if a label is not simply a value and we don't know the structure of the elements/metadata. We could compare with other labels in the same namespace but error on other labels.
+
