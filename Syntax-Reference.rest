@@ -5,7 +5,7 @@ Fast Refresher on fasmg Syntax
 
 .. csv-table:: Previous Values
    :header: "N/A","Discarded","Preserved","Brought Back","/w Transfer"
-   :widths: 10,10,10,10,10
+   :widths: 10,10,11,12,13
 
    ":=","=",	"=:",	"restore","take [CALM]"
    "",	"reequ","equ",	"restore","take [CALM]"
