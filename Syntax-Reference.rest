@@ -3,9 +3,9 @@ Fast Refresher on fasmg Syntax
 
 
 
-.. csv-table:: Previous Values
+.. csv-table:: **Previous Values**
    :header: "N/A","Discarded","Preserved","Brought Back","/w Transfer"
-   :widths: 10,10,11,12,13
+   :widths: 10,11,13,15,15
 
    ":=","=",	"=:",	"restore","take [CALM]"
    "",	"reequ","equ",	"restore","take [CALM]"
